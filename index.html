@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAVEX Labs — Ingeniería de Software Educativo y ESFM Go</title>
+  <meta name="description" content="MAVEX Labs es un estudio boliviano de desarrollo de software educativo, aplicaciones móviles Android y plataformas web. Conoce ESFM Go, nuestra aplicación de preparación para postulantes a las ESFM y Unidades Académicas.">
+  <meta name="theme-color" content="#18A8F0">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_BO">
+  <meta property="og:title" content="MAVEX Labs — Software Educativo y ESFM Go">
+  <meta property="og:description" content="Estudio boliviano especializado en tecnología educativa, aplicaciones Android nativas, software a medida y desarrollo web.">
+  <meta property="og:image" content="images/icon-esfmgo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/icon-esfmgo.png">
+
+  <!-- Google Fonts: Nunito (estructura y botones) + Plus Jakarta Sans (lectura formal) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#inicio" class="skip-link">Ir al contenido principal</a>
+
+  <!-- ==================== BARRA DE NAVEGACIÓN FIJA ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#inicio" class="brand" aria-label="MAVEX Labs - Inicio">
+        <img src="images/logo-mavex.svg" alt="Logotipo de MAVEX Labs" class="brand-logo" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name">MAVEX <span class="brand-accent">Labs</span></span>
+          <span class="brand-tag">Bolivia</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#productos" class="nav-link">Productos</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <a href="#productos" class="btn btn-primary btn-sm nav-mobile-cta">Conoce ESFM Go</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Cambiar entre modo claro y modo oscuro"
+          aria-pressed="false"
+          title="Modo claro / oscuro"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#productos" class="btn btn-primary btn-sm nav-desktop-cta">Conoce ESFM Go</a>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. INICIO (HERO) ==================== -->
+    <section class="hero section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="kicker-pill">
+            MAVEX Labs • Tecnología Educativa en Bolivia
+          </div>
+
+          <h1 class="hero-title">
+            Software educativo y aplicaciones diseñadas para estudiar con método.
+          </h1>
+
+          <p class="hero-subtitle">
+            Somos un estudio boliviano de desarrollo tecnológico. Diseñamos aplicaciones móviles Android, sistemas a medida y plataformas web combinando rigor técnico con interfaces claras, interactivas y fáciles de adoptar.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#productos" class="btn btn-primary btn-lg">
+              Explorar ESFM Go
+            </a>
+            <a href="#contacto" class="btn btn-secondary btn-lg">
+              Solicitar un servicio
+            </a>
+          </div>
+
+          <!-- Cinta compacta de credenciales técnicas -->
+          <div class="hero-metrics" aria-label="Especialidades de MAVEX Labs">
+            <div class="metric-item">
+              <strong>EdTech</strong>
+              <span>Aprendizaje guiado</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>Android</strong>
+              <span>Desarrollo nativo</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>Web &amp; Software</strong>
+              <span>Soluciones a medida</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mockup de celular con captura real de ESFM Go + 3 insignias táctiles -->
+        <div class="hero-visual reveal">
+          <div class="phone-stage">
+            <img
+              src="images/mascota-feliz.png"
+              alt="Llama Azul, mascota oficial de ESFM Go"
+              class="floating-mascot"
+              width="86"
+              height="89"
+            >
+
+            <div class="floating-badge badge-top-left">
+              <span class="badge-icon badge-blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </span>
+              <div class="badge-copy">
+                <strong>+100 preguntas</strong>
+                <span>por simulacro</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-mid-right">
+              <span class="badge-icon badge-cobalt">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l22 22"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              </span>
+              <div class="badge-copy">
+                <strong>Modo Offline</strong>
+                <span>Uso sin conexión</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-left">
+              <span class="badge-icon badge-amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              </span>
+              <div class="badge-copy">
+                <strong>Android</strong>
+                <span>App nativa ligera</span>
+              </div>
+            </div>
+
+            <div class="phone-mockup phone-hero">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img
+                  src="images/screen-inicio.jpg"
+                  alt="Pantalla principal real de ESFM Go con progreso global, racha semanal y componentes oficiales"
+                  width="507"
+                  height="1100"
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja de componentes (estética limpia estilo Duolingo) -->
+    <div class="band-strip" aria-label="Áreas cubiertas en ESFM Go">
+      <div class="container band-strip-inner">
+        <span class="band-label">ESFM Go cubre los 4 componentes:</span>
+        <div class="band-tags">
+          <span class="band-tag">Comprensión Lectora</span>
+          <span class="band-tag">Razonamiento Lógico</span>
+          <span class="band-tag">Conocimientos Generales</span>
+          <span class="band-tag">Habilidades Socioemocionales</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 2. NOSOTROS ==================== -->
+    <section class="section" id="nosotros">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Nosotros</span>
+          <h2 class="section-title">Diseño claro, tecnología confiable y enfoque educativo</h2>
+          <p class="section-lead">
+            En MAVEX Labs desarrollamos herramientas digitales pensadas para la realidad académica y tecnológica de Bolivia.
+          </p>
+        </div>
+
+        <!-- Quiénes somos -->
+        <div class="about-story card-3d reveal">
+          <div class="about-story-text">
+            <h3>Quiénes somos</h3>
+            <p>
+              <strong>MAVEX Labs</strong> es un estudio independiente de ingeniería de software y tecnología educativa en Bolivia. Nuestro trabajo une la claridad visual del aprendizaje interactivo con estándares sólidos de desarrollo móvil y web.
+            </p>
+            <p>
+              Construimos productos propios orientados a la preparación académica —como <strong>ESFM Go</strong>— y acompañamos a instituciones, docentes y empresas en el diseño y desarrollo de aplicaciones, sistemas internos y sitios web.
+            </p>
+          </div>
+          <div class="about-story-visual">
+            <div class="mascot-frame">
+              <img
+                src="images/mascota-leyendo.png"
+                alt="Mascota Llama Azul de ESFM Go estudiando con un libro"
+                width="160"
+                height="160"
+                loading="lazy"
+              >
+              <span class="mascot-tag">Estudio constante y ordenado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Misión y Visión -->
+        <div class="mv-grid">
+          <article class="card-3d mv-card reveal">
+            <div class="icon-badge icon-badge-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="6"/>
+                <circle cx="12" cy="12" r="2"/>
+              </svg>
+            </div>
+            <h3>Misión</h3>
+            <p>
+              Crear aplicaciones educativas y soluciones de software accesibles, estables y bien diseñadas que faciliten el aprendizaje autónomo y optimicen los procesos digitales de estudiantes, profesionales e instituciones en Bolivia.
+            </p>
+          </article>
+
+          <article class="card-3d mv-card reveal">
+            <div class="icon-badge icon-badge-cobalt">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3>Visión</h3>
+            <p>
+              Consolidar a MAVEX Labs como un referente nacional en tecnología educativa y desarrollo de software a medida, reconocido por la calidad técnica, la utilidad real y la sencillez de uso de cada producto.
+            </p>
+          </article>
+        </div>
+
+        <!-- 3 Pilares de trabajo -->
+        <div class="pillars-grid">
+          <article class="card-3d pillar-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+              </svg>
+            </div>
+            <h4>Diseño centrado en el usuario</h4>
+            <p>Jerarquía visual ordenada, controles táctiles evidentes y flujos directos que reducen la fricción al estudiar o trabajar.</p>
+          </article>
+
+          <article class="card-3d pillar-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <h4>Tecnología escalable y segura</h4>
+            <p>Código nativo y estructurado, buen rendimiento en dispositivos Android cotidianos y operación estable con o sin conexión.</p>
+          </article>
+
+          <article class="card-3d pillar-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h4>Impacto educativo</h4>
+            <p>Práctica estructurada, retroalimentación fundamentada y hábitos diarios medibles para respaldar la formación académica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PRODUCTOS — ESFM GO ==================== -->
+    <section class="section section-alt" id="productos">
+      <div class="container">
+        <!-- Encabezado del Producto Estrella -->
+        <div class="product-hero-header reveal">
+          <div class="product-identity">
+            <img
+              src="images/icon-esfmgo.png"
+              alt="Ícono oficial de ESFM Go"
+              class="app-icon-large"
+              width="88"
+              height="88"
+              loading="lazy"
+            >
+            <div>
+              <span class="star-badge">App Estrella</span>
+              <h2 class="product-title">ESFM Go</h2>
+            </div>
+          </div>
+
+          <p class="product-lead">
+            Aplicación móvil orientada a postulantes de las <strong>Escuelas Superiores de Formación de Maestras y Maestros (ESFM)</strong> y <strong>Unidades Académicas (UA)</strong> en Bolivia. Organiza el temario oficial en sesiones guiadas, simulacros cronometrados de 100 preguntas y módulos de práctica sin conexión.
+          </p>
+        </div>
+
+        <!-- Visor Interactivo de Capturas Reales -->
+        <div class="showcase-wrapper card-3d reveal">
+          <div class="showcase-tabs" role="tablist" aria-label="Pantallas de ESFM Go por módulo">
+            <button type="button" class="tab-pill active" role="tab" aria-selected="true" data-slide="0">Inicio</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-slide="1">Plan Oficial</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-slide="2">Estudio</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-slide="3">Laboratorio</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-slide="4">Simulacro</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-slide="5">Quiz</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-slide="7">Flashcards</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-slide="8">Minijuegos</button>
+          </div>
+
+          <div class="carousel-layout">
+            <button type="button" class="carousel-arrow prev" id="carouselPrev" aria-label="Captura anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+
+            <div class="carousel-phone-col">
+              <div class="phone-mockup phone-carousel" id="carouselViewport" tabindex="0" aria-roledescription="carrusel" aria-label="Capturas reales de ESFM Go">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen carousel-track-wrap">
+                  <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide">
+                      <img src="images/screen-inicio.jpg" alt="Pantalla principal de ESFM Go con avance global y racha semanal" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-plan-estudio.jpg" alt="Plan de Estudio Oficial ESFM con los cuatro componentes" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-estudio.jpg" alt="Área de estudio guiada con resumen, explicación e idea principal" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-laboratorio.jpg" alt="Laboratorio Matemático Visual paso a paso" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-simulacro.jpg" alt="Simulacro de examen cronometrado de 100 preguntas" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-quiz-correcto.jpg" alt="Retroalimentación inmediata con sustento didáctico en Quiz" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-quiz-feedback.jpg" alt="Explicación de respuesta incorrecta en Quiz de Matemática" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-flashcards.jpg" alt="Tarjetas interactivas Flashcards para repaso rápido" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-sopa-letras.jpg" alt="Minijuego Sopa de Letras sobre contenidos de estudio" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-cartas.jpg" alt="Minijuego Cartas Volteables de memoria" loading="lazy">
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="images/screen-onboarding.jpg" alt="Configuración inicial de nombre y avatar en ESFM Go" loading="lazy">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="swipe-hint" aria-hidden="true">Desliza o utiliza las flechas para ver las 11 pantallas reales</p>
+            </div>
+
+            <button type="button" class="carousel-arrow next" id="carouselNext" aria-label="Captura siguiente">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+
+            <div class="carousel-info" aria-live="polite">
+              <div class="slide-meta-row">
+                <span class="slide-counter" id="slideCounter">01 / 11</span>
+                <span class="slide-module-tag" id="slideModuleTag">Inicio y Progreso</span>
+              </div>
+              <h3 class="slide-title" id="slideTitle">Panel Principal y Racha Semanal</h3>
+              <p class="slide-desc" id="slideDesc">
+                Consulta tu porcentaje de avance global ESFM, controla tu meta diaria y retoma directamente tu última lección.
+              </p>
+
+              <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Seleccionar captura"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Módulos Clave en Tarjetas 3D -->
+        <div class="features-grid">
+          <article class="card-3d feature-card reveal">
+            <div class="feature-top">
+              <div class="icon-badge icon-badge-blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                </svg>
+              </div>
+              <span class="feature-chip">4 Áreas Oficiales</span>
+            </div>
+            <h3>Área de Estudio Guiada</h3>
+            <p>
+              Preparación estructurada pregunta por pregunta en <strong>Comprensión Lectora</strong>, <strong>Razonamiento Lógico</strong> (con Laboratorio Matemático interactivo), <strong>Conocimientos Generales</strong> y <strong>Habilidades Socioemocionales</strong>.
+            </p>
+          </article>
+
+          <article class="card-3d feature-card reveal">
+            <div class="feature-top">
+              <div class="icon-badge icon-badge-cobalt">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <span class="feature-chip">100 Preguntas • 2 h</span>
+            </div>
+            <h3>Simulacros de Examen</h3>
+            <p>
+              Evaluaciones cronometradas de 2 horas con <strong>25 preguntas por área</strong>, 7 simulacros numerados más examen aleatorio y revisión completa con sustento didáctico en cada ítem.
+            </p>
+          </article>
+
+          <article class="card-3d feature-card reveal">
+            <div class="feature-top">
+              <div class="icon-badge icon-badge-amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                </svg>
+              </div>
+              <span class="feature-chip">Práctica Diaria</span>
+            </div>
+            <h3>Quiz Rápido, Flashcards y Minijuegos</h3>
+            <p>
+              Repaso ágil con retroalimentación inmediata, tarjetas volteables, sopa de letras, cartas de memoria, meta diaria configurable, recordatorios y seguimiento de racha semanal.
+            </p>
+          </article>
+
+          <article class="card-3d feature-card reveal">
+            <div class="feature-top">
+              <div class="icon-badge icon-badge-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                </svg>
+              </div>
+              <span class="feature-chip">Modo Offline</span>
+            </div>
+            <h3>Lector de Bibliografía y Modo Offline</h3>
+            <p>
+              Lectura integrada con herramientas de subrayado, marcadores, modo claro y oscuro, y acceso completo a los módulos de estudio sin necesidad de conexión a internet.
+            </p>
+          </article>
+        </div>
+
+        <!-- Bloque de Descarga Google Play (con identidad Azul ESFM sólida) -->
+        <div class="product-cta-banner reveal">
+          <div class="product-cta-copy">
+            <h3>Descarga ESFM Go en Android</h3>
+            <p>Accede al plan de estudio, laboratorio matemático, simulacros y bibliografía desde tu dispositivo móvil.</p>
+          </div>
+
+          <div class="product-cta-actions">
+            <!-- REEMPLAZAR_URL_GOOGLE_PLAY -->
+            <a href="#contacto" class="btn btn-white-3d btn-lg" id="googlePlayCta">
+              <svg class="play-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.47 1.47 0 0 1-.61-1.19V3.004c0-.487.24-.92.61-1.19zm11.24 11.243l2.637 2.637-11.53 6.533 8.893-9.17zm3.747-2.123l2.49 1.411c.71.402.71 1.428 0 1.83l-2.49 1.411-2.852-2.326 2.852-2.326zM5.957 1.773l11.53 6.533-2.637 2.637-8.893-9.17z"/>
+              </svg>
+              <span>
+                <small>Aplicación oficial</small>
+                <strong>Disponible en Google Play</strong>
+              </span>
+            </a>
+
+            <div class="product-legal-links">
+              <a href="https://sites.google.com/view/polticadeprivacidadesfmgo/p%C3%A1gina-principal" target="_blank" rel="noopener noreferrer">Política de Privacidad</a>
+              <span aria-hidden="true">•</span>
+              <a href="https://sites.google.com/view/polticadeprivacidadesfmgo/terminos" target="_blank" rel="noopener noreferrer">Términos y Condiciones</a>
+              <span aria-hidden="true">•</span>
+              <a href="https://sites.google.com/view/polticadeprivacidadesfmgo/eliminar-cuenta" target="_blank" rel="noopener noreferrer">Eliminación de Cuenta</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aviso de independencia institucional (obligatorio) -->
+        <aside class="disclaimer-box reveal" aria-label="Aviso de independencia institucional">
+          <div class="disclaimer-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" y1="16" x2="12" y2="12"/>
+              <line x1="12" y1="8" x2="12.01" y2="8"/>
+            </svg>
+          </div>
+          <p>
+            <strong>Aviso de independencia institucional:</strong> <strong>ESFM Go</strong> es una aplicación educativa privada e independiente desarrollada por <strong>MAVEX Labs</strong>. No pertenece, no representa ni está afiliada oficialmente al Ministerio de Educación del Estado Plurinacional de Bolivia ni a ninguna Escuela Superior de Formación de Maestras y Maestros (ESFM) o Unidad Académica (UA).
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SERVICIOS ==================== -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Servicios</span>
+          <h2 class="section-title">Desarrollo tecnológico a medida</h2>
+          <p class="section-lead">
+            Diseñamos y construimos aplicaciones móviles, software institucional y sitios web con arquitectura mantenible e interfaces claras.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Servicio 1 -->
+          <article class="card-3d service-card reveal">
+            <div class="icon-badge icon-badge-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                <line x1="12" y1="18" x2="12.01" y2="18"/>
+              </svg>
+            </div>
+            <h3>Desarrollo de Aplicaciones Móviles</h3>
+            <p>
+              Aplicaciones Android nativas orientadas a rendimiento, estabilidad y buena experiencia de usuario.
+            </p>
+            <ul class="service-list">
+              <li>Desarrollo nativo en Kotlin y Jetpack Compose</li>
+              <li>Integración con Firebase y funcionamiento offline</li>
+              <li>Diseño de interfaz interactivo y publicación en Google Play</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary btn-block quote-service-btn"
+              data-service="App Móvil"
+            >
+              Cotizar este servicio
+            </button>
+          </article>
+
+          <!-- Servicio 2 -->
+          <article class="card-3d service-card reveal">
+            <div class="icon-badge icon-badge-cobalt">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3>Desarrollo de Software a Medida</h3>
+            <p>
+              Sistemas diseñados según los requerimientos operativos de instituciones educativas y organizaciones.
+            </p>
+            <ul class="service-list">
+              <li>Sistemas académicos y módulos de evaluación</li>
+              <li>Plataformas de gestión interna y control de registros</li>
+              <li>Automatización de flujos y reportes administrativos</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary btn-block quote-service-btn"
+              data-service="Software a Medida"
+            >
+              Cotizar este servicio
+            </button>
+          </article>
+
+          <!-- Servicio 3 -->
+          <article class="card-3d service-card reveal">
+            <div class="icon-badge icon-badge-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3>Desarrollo de Páginas Web</h3>
+            <p>
+              Sitios web rápidos, claros y totalmente adaptados a teléfonos móviles, tablets y computadoras.
+            </p>
+            <ul class="service-list">
+              <li>Sitios corporativos y portales informativos</li>
+              <li>Páginas de presentación de productos y servicios</li>
+              <li>Estructura semántica, carga ligera y soporte SEO base</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary btn-block quote-service-btn"
+              data-service="Página Web"
+            >
+              Cotizar este servicio
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CONTACTO ==================== -->
+    <section class="section section-alt" id="contacto">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Contacto</span>
+          <h2 class="section-title">Solicita una cotización o consulta técnica</h2>
+          <p class="section-lead">
+            Comunícate con nuestro equipo para coordinar proyectos de desarrollo o resolver dudas relacionadas con ESFM Go.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Canales oficiales -->
+          <div class="contact-channels card-3d reveal">
+            <h3>Canales de atención</h3>
+            <p class="contact-intro">
+              Atendemos consultas de desarrollo, alianzas institucionales y soporte técnico desde Bolivia.
+            </p>
+
+            <div class="email-copy-card">
+              <div class="email-meta">
+                <span class="meta-label">Correo electrónico oficial</span>
+                <a href="mailto:mavex.technology.labs@gmail.com" class="email-address" id="officialEmail">
+                  mavex.technology.labs@gmail.com
+                </a>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm copy-btn" id="copyEmailBtn">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span id="copyBtnText">Copiar correo</span>
+              </button>
+            </div>
+            <div class="copy-toast" id="copyToast" role="status" aria-live="polite">
+              ¡Correo copiado!
+            </div>
+
+            <div class="location-row">
+              <span class="loc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <strong>Ubicación</strong>
+                <span>Bolivia • Atención digital a nivel nacional</span>
+              </div>
+            </div>
+
+            <div class="socials-block">
+              <span class="meta-label">Canales y redes oficiales</span>
+              <div class="social-grid">
+                <!-- REEMPLAZAR_URL_WHATSAPP -->
+                <a href="#contacto" class="social-pill" data-placeholder="WhatsApp">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <span>WhatsApp</span>
+                </a>
+
+                <!-- REEMPLAZAR_URL_FACEBOOK -->
+                <a href="#contacto" class="social-pill" data-placeholder="Facebook">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                  <span>Facebook</span>
+                </a>
+
+                <!-- REEMPLAZAR_URL_INSTAGRAM -->
+                <a href="#contacto" class="social-pill" data-placeholder="Instagram">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  <span>Instagram</span>
+                </a>
+
+                <!-- REEMPLAZAR_URL_TIKTOK -->
+                <a href="#contacto" class="social-pill" data-placeholder="TikTok">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                  <span>TikTok</span>
+                </a>
+
+                <!-- REEMPLAZAR_URL_GOOGLE_PLAY -->
+                <a href="#contacto" class="social-pill social-pill-wide" data-placeholder="Google Play">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.47 1.47 0 0 1-.61-1.19V3.004c0-.487.24-.92.61-1.19zm11.24 11.243l2.637 2.637-11.53 6.533 8.893-9.17zm3.747-2.123l2.49 1.411c.71.402.71 1.428 0 1.83l-2.49 1.411-2.852-2.326 2.852-2.326zM5.957 1.773l11.53 6.533-2.637 2.637-8.893-9.17z"/></svg>
+                  <span>Google Play — MAVEX Labs</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario de contacto -->
+          <div class="contact-form-card card-3d reveal">
+            <h3>Formulario de contacto</h3>
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="contactName">Nombre completo</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  placeholder="Ingresa tu nombre y apellido"
+                  autocomplete="name"
+                  required
+                >
+                <span class="field-error" id="errorName"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Correo electrónico</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  placeholder="nombre@correo.com"
+                  autocomplete="email"
+                  required
+                >
+                <span class="field-error" id="errorEmail"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactService">Servicio de interés</label>
+                <select id="contactService" name="service" required>
+                  <option value="">Selecciona una opción...</option>
+                  <option value="App Móvil">Desarrollo de App Móvil</option>
+                  <option value="Software a Medida">Desarrollo de Software a Medida</option>
+                  <option value="Página Web">Desarrollo de Página Web</option>
+                  <option value="Consulta sobre ESFM Go">Consulta sobre ESFM Go</option>
+                </select>
+                <span class="field-error" id="errorService"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Mensaje</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="4"
+                  placeholder="Describe brevemente tu proyecto, requerimiento o consulta..."
+                  required
+                ></textarea>
+                <span class="field-error" id="errorMessage"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Preparar envío por correo
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden>
+                <div class="feedback-content">
+                  <strong>Mensaje preparado correctamente</strong>
+                  <p id="feedbackText"></p>
+                  <div class="feedback-actions">
+                    <a href="#" id="mailtoActionBtn" class="btn btn-primary btn-sm">Abrir en cliente de correo</a>
+                    <button type="button" id="resetFormBtn" class="btn btn-secondary btn-sm">Nueva consulta</button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PIE DE PÁGINA (FOOTER) ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#inicio" class="brand footer-brand">
+            <img src="images/logo-mavex.svg" alt="Logotipo de MAVEX Labs" class="brand-logo" width="38" height="38" loading="lazy">
+            <span class="brand-text">
+              <span class="brand-name">MAVEX <span class="brand-accent">Labs</span></span>
+              <span class="brand-tag">Bolivia</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Estudio boliviano de desarrollo de tecnología educativa, aplicaciones móviles Android, software a medida y páginas web.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Secciones</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal de ESFM Go</h4>
+          <ul>
+            <li>
+              <a href="https://sites.google.com/view/polticadeprivacidadesfmgo/p%C3%A1gina-principal" target="_blank" rel="noopener noreferrer">
+                Política de Privacidad
+              </a>
+            </li>
+            <li>
+              <a href="https://sites.google.com/view/polticadeprivacidadesfmgo/terminos" target="_blank" rel="noopener noreferrer">
+                Términos y Condiciones
+              </a>
+            </li>
+            <li>
+              <a href="https://sites.google.com/view/polticadeprivacidadesfmgo/eliminar-cuenta" target="_blank" rel="noopener noreferrer">
+                Eliminación de Cuenta y Datos
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 MAVEX Labs. Todos los derechos reservados.</p>
+        <p class="footer-note">ESFM Go es una aplicación independiente desarrollada por MAVEX Labs.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
